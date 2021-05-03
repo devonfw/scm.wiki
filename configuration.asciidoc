@@ -1,0 +1,15 @@
+:toc: macro
+toc::[]
+
+= Configuration
+
+_Configuration is the link:scm[SCM] domain of identifying and recording all configuration aspects of a software product._
+
+== Disciplines
+
+The configuration domain consists of the following disciplines:
+
+* link:version-identification[version-identification]
+* link:version-control[version-control]
+* link:artifact-management[artifact-management]
+* link:issue-tracking[issue-tracking]

@@ -1,0 +1,13 @@
+:toc: macro
+toc::[]
+
+= Build & Deployment
+
+_Build & deploymnet is the link:scm[SCM] domain of building a complete software product out of its source artefacts and deploying the product on according target environments._
+
+== Disciplines
+
+The build & deploymnet domain consists of the following disciplines:
+
+* link:build-management[build-management]
+* link:deployment-management[deployment-management]
