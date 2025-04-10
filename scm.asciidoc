@@ -22,7 +22,7 @@ SCM identifies and tracks the configuration of artifacts at various points in ti
 
 The following sections contain the complete compendium of https://github.com/devonfw/scm/[software-configuration-management] (SCM).
 You can also read the latest version of this documentation online in the http://github.com/devonfw/scm/wiki[scm wiki]
-or at https://devonfw.com/website/pages/docs/scm.html[scm on devonfw.com].
+or at https://devonfw.com/website/pages/docs/scm.asciidoc.html[scm on devonfw.com].
 
 image::images/scm.png["software-configuration-management model",scaledwidth="80%",align="center",link="https://raw.githubusercontent.com/devonfw/scm/master/documentation/images/scm.svg"]
 
@@ -36,28 +36,28 @@ Software-configuration-management consists of the following domains:
 * link:build-and-deployment[build & deployment]
 * link:configuration[configuration]
 
-include::build-and-deployment[leveloffset=1]
+include::build-and-deployment.asciidoc[leveloffset=1]
 
-include::build-management[leveloffset=1]
+include::build-management.asciidoc[leveloffset=1]
 
-include::deployment-management[leveloffset=1]
-
-<<<<
-
-include::configuration[leveloffset=1]
-
-include::version-identification[leveloffset=1]
-
-include::version-control[leveloffset=1]
-
-include::artifact-management[leveloffset=1]
-
-include::issue-tracking[leveloffset=1]
+include::deployment-management.asciidoc[leveloffset=1]
 
 <<<<
 
-include::release-and-change[leveloffset=1]
+include::configuration.asciidoc[leveloffset=1]
 
-include::release-management[leveloffset=1]
+include::version-identification.asciidoc[leveloffset=1]
 
-include::change-request-management[leveloffset=1]
+include::version-control.asciidoc[leveloffset=1]
+
+include::artifact-management.asciidoc[leveloffset=1]
+
+include::issue-tracking.asciidoc[leveloffset=1]
+
+<<<<
+
+include::release-and-change.asciidoc[leveloffset=1]
+
+include::release-management.asciidoc[leveloffset=1]
+
+include::change-request-management.asciidoc[leveloffset=1]
